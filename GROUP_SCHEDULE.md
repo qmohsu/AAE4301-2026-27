@@ -1,7 +1,7 @@
 # Group schedule · AAE4301
 [Course home](README.md) · [Registration guide](GROUP_REGISTRATION.md) · [Team matching](https://github.com/qmohsu/AAE4301-2026-27/issues/27)
 
-**All times are HKT in 2027.** Use the Group ID link to open its registration thread. Check the issue label and the course opening announcement before posting.
+**All times are HKT in 2027.** Each Group ID links to its schedule and status. After registration opens, [submit one PR per team](GROUP_REGISTRATION.md). Issue comments do not register you.
 
 - **Flight Simulator** · FJ005, 90 minutes. Two teams share a session, with at most 10 students in the room.
 - **IC Workshop** · All 26 groups attend on **Wed 17 Feb, 15:30–18:30**. Room assignments are pending. Stay with your team.

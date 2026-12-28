@@ -7,34 +7,37 @@ Check the whole team's availability for the full lab and presentation. All group
 
 **Still looking for teammates?** A student on their own, a team of two or three, or a team with no workable slot can use [one matching request](https://github.com/qmohsu/AAE4301-2026-27/issues/27). If you already have a request, update it rather than posting again.
 
-## 2. Register once in W1
+## 2. Open one pull request in W1
 
-After registration opens, the leader follows the first-choice Group ID link on the [schedule](GROUP_SCHEDULE.md) and copies the comment format from that Issue. List the leader's agreed alias first. Put up to two different backup IDs in the same comment. Leave a backup blank if no other slot works.
+**Registration is closed until the course announcement.** Wait for access instructions. If you cannot access the repository, contact the teaching team privately.
 
-**Example only** · A team of five can attend the first simulator session on 25 Jan or the first session on 15 Feb. They prefer the 15:30 presentation on 31 Mar. They would post this once on [G01](https://github.com/qmohsu/AAE4301-2026-27/issues/1).
+1. Choose **A** (leader and Author) and **B** (peer Reviewer). Agree on aliases. Read the [schedule](GROUP_SCHEDULE.md). Issues #1–26 show slots and status only.
+2. **A** forks the course repository after access opens. In the fork, create a branch such as `register-G01`. From `main` as your starting point, add just `groups/G01.md` for your first choice. Use the example below with your own group code, size and aliases. Do not edit the schedule or another team's file.
+3. Commit on that branch. Open a **Pull request** from your branch to `qmohsu/AAE4301-2026-27` → `main`. Title it `Register G01`. Complete the [PR form](.github/PULL_REQUEST_TEMPLATE.md). Include up to two distinct backup IDs, Saturday availability and full-lab status. Use **Pending date** for an undated lab. Share the PR link with B.
+4. **B** opens **Files changed** and leaves a review comment checking team size, both time slots and the proposed file. For example, “G01 has five seats. All five can attend the full lab and the 31 March presentation.” Flag a conflict privately.
+5. **A** replies, makes corrections on the same branch and asks B to recheck. Submit by **Fri 15 Jan 2027, 18:00 HKT**. Keep one PR open per team. No separate PRs for backups or comments to register. Do not push directly to the course `main`.
 
-```text
-First choice     G01
-Team size        5
-Members          A, B, C, D, E
-Backup 1         G02
-Backup 2         G05
-10 Apr           No
-Full lab         Yes
+Example file for a team of five, leader first
+
+```md
+# G01
+
+Team size: 5
+Aliases: A, B, C, D, E
 ```
 
-If the extra lab date is unknown, choose **Pending date**. Report a personal conflict privately. Your comment, including the account that posted it, is visible to others with repository access. Use only aliases agreed by your team. Share official identity details with teaching staff privately.
+Use only agreed aliases. Repository readers can see account names, commit metadata and PR history. Check your GitHub email privacy before committing. Keep names, IDs, email addresses, personal timetables and lab work out of registration files, PRs and Issues. Show staff your PR link for private identity checks.
 
-## 3. Wait for W2 confirmation
+## 3. Follow the same PR through W2
 
-| Issue label | Meaning |
+| Status | What to do |
 | --- | --- |
-| Available | No request has been reviewed for this ID. The label may lag behind new comments. |
-| Pending | Staff are checking requests, team sizes and timetable conflicts. |
-| Confirmed | Staff have allocated this ID. Check the private confirmation to see which team received it. |
-| Matching | Help for students seeking teammates or a suitable slot. |
+| [Open](https://github.com/qmohsu/AAE4301-2026-27/pulls?q=is%3Apr+is%3Aopen) | Respond to reviews. A request does not reserve a slot. |
+| Alternative agreed | A updates the title, proposed ID and filename in the same PR. Use the latest course `main` and keep the original team's file intact if the first choice is taken. B checks again. |
+| [Merged](https://github.com/qmohsu/AAE4301-2026-27/pulls?q=is%3Apr+is%3Amerged) | Only Martin (Lead TA) approves and merges registration PRs. Check the private confirmation for your final ID. |
+| Closed without merge | Contact Martin privately if you still need a place. |
 
-The teaching team checks the requests received by **Fri 15 Jan, 18:00 HKT**. If several teams choose the same ID, the team with fewer feasible options has priority. Staff will check alternatives with the affected teams. Submission time gives no priority.
+Martin checks enrolment privately, resolves duplicates and matches whole teams. If requests clash, teams with fewer feasible choices have priority. Early submission gives no priority. Agree on an alternative before changing IDs. Issues show Available, Pending or Confirmed for each slot. Use [#27](https://github.com/qmohsu/AAE4301-2026-27/issues/27) only for matching.
 
 Check your proposed allocation in W2 and flag conflicts privately within 48 hours. Reconfirm any undated lab once its time is available. The first simulator groups, G01–G04, should be confirmed by Fri 22 Jan for Mon 25 Jan.
 
@@ -46,4 +49,4 @@ Once confirmed, use the [team template](https://github.com/qmohsu/AAE4301-Case-S
 - [IC Workshop record](https://github.com/qmohsu/AAE4301-Case-Study-Template/blob/main/IC-Workshop/README.md) · Compare AM and FM spectra and speech clarity. Keep evidence for W7.
 - **Case Study** · Keep the same team and confirm the topic in W6. Use Canvas for your final slide submission.
 
-Leave the registration thread for group selection. Keep all lab evidence and case work in the private team repository.
+Rotate Author and Reviewer by activity using the [team rotation](https://github.com/qmohsu/AAE4301-Case-Study-Template/blob/main/GROUP_INFO.md#author-and-reviewer-rotation). Keep all lab evidence and case work in the private team repository.
