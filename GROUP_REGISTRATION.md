@@ -11,7 +11,7 @@ Check the whole team's availability for the full lab and presentation. All group
 
 **Registration is closed until the course announcement.** This board is public. Your GitHub profile, fork, commits, PR and comments are visible to anyone. Check your profile and commit email before posting. If you have a privacy or access concern, contact the teaching team privately first.
 
-1. Choose a **team leader** to open the PR and another member to review it. Check that everyone agrees to list their full name publicly alongside the group schedule. If anyone has concerns, contact Martin privately before creating the file. Read the [schedule](GROUP_SCHEDULE.md). Issues #1–26 show slots and status only.
+1. Choose a **team leader** to open the PR and another member to review it. Check that everyone agrees to list their full name publicly alongside the group schedule. If anyone has concerns, contact Li-Ta or Martin privately before creating the file. Read the [schedule](GROUP_SCHEDULE.md). Issues #1–26 show slots and status only.
 2. The **team leader** forks the course repository when W1 registration opens. In the fork, create a branch such as `register-G01`. From `main` as your starting point, add just `groups/G01.md` for your first choice. Use the example below with your group code, size and full names as shown on the course roster. Do not edit the schedule or another team's file.
 3. Commit on that branch. Open a **Pull request** from your branch to `qmohsu/AAE4301-2026-27` → `main`. Title it `Register G01`. Complete the [PR form](.github/PULL_REQUEST_TEMPLATE.md). Include up to two distinct backup IDs, Saturday availability and full-lab status. Use **Pending date** for an undated lab. Share the PR link with the reviewer.
 4. The **reviewer** opens **Files changed** and leaves a review comment checking the names, team size, both time slots and the proposed file. For example, “G01 has five seats. All five can attend the full lab and the 31 March presentation.” Flag a conflict privately.
@@ -42,9 +42,9 @@ Use the GitHub no-reply email for commits. Keep student IDs, contact details, pe
 | [Open](https://github.com/qmohsu/AAE4301-2026-27/pulls?q=is%3Apr+is%3Aopen) | Respond to reviews. A request does not reserve a slot. |
 | Alternative agreed | The leader updates the title, proposed ID and filename in the same PR. Use the latest course `main` and keep the original team's file intact if the first choice is taken. The reviewer checks again. |
 | [Merged](https://github.com/qmohsu/AAE4301-2026-27/pulls?q=is%3Apr+is%3Amerged) | Li-Ta Hsu or Martin (Lead TA) can merge a registration PR after the roster and capacity checks. Check the private confirmation for your final ID. |
-| Closed without merge | Contact Martin privately if you still need a place. |
+| Closed without merge | Contact Li-Ta or Martin privately if you still need a place. |
 
-Martin checks enrolment privately, resolves duplicates and matches whole teams. If requests clash, teams with fewer feasible choices have priority. Early submission gives no priority. Agree on an alternative before changing IDs. Issues show Available, Pending or Confirmed for each slot. Use [#27](https://github.com/qmohsu/AAE4301-2026-27/issues/27) only for matching.
+Li-Ta and Martin share responsibility for private enrolment checks, duplicate requests and team matching. If requests clash, teams with fewer feasible choices have priority. Early submission gives no priority. Agree on an alternative before changing IDs. Issues show Available, Pending or Confirmed for each slot. Use [#27](https://github.com/qmohsu/AAE4301-2026-27/issues/27) only for matching.
 
 Check your proposed allocation in W2 and flag conflicts privately within 48 hours. Reconfirm any undated lab once its time is available. The first simulator groups, G01–G04, should be confirmed by Fri 22 Jan for Mon 25 Jan.
 

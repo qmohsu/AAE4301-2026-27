@@ -20,7 +20,7 @@ Choose one team for the **Flight Simulator**, **IC Workshop** and **Case Study**
 
 [Open PRs](https://github.com/qmohsu/AAE4301-2026-27/pulls?q=is%3Apr+is%3Aopen) · [Merged PRs](https://github.com/qmohsu/AAE4301-2026-27/pulls?q=is%3Apr+is%3Amerged)
 
-An open PR is a request. Martin checks the roster privately and confirms the allocation in W2 after merging. Submission time gives no priority. Never push to `main` or merge a registration yourself.
+An open PR is a request. Li-Ta or Martin checks the roster privately and confirms the allocation in W2 after merging. Submission time gives no priority. Never push to `main` or merge a registration yourself.
 
 ### Check the status of a slot
 
@@ -34,7 +34,7 @@ Issues #1–26 show schedules and manual status labels. Comments do not register
 | --- | --- |
 | This registration board | Group preferences and team size. Enter each member’s full name as on the course roster once in `groups/Gxx.md`. Repository readers can see account names, commits and reviews. |
 | Your private `AAE4301-Gxx` repository | Both lab records, case analysis and final slides. The assigned Reviewer merges each reviewed PR into `main` by the deadline. Two teams sharing a simulator slot each submit their own record. |
-| Assignments 1 and 2 (individual) | Push your signed PDF to `main` in your own private repository, shared only with authorised teaching staff. Send staff the commit link privately by the deadline. |
+| Assignments 1 and 2 (individual) | Push your signed PDF to `main` in your own private repository, shared only with Li-Ta and Martin. Send either of them the commit link privately by the deadline. |
 
 Keep grades, personal timetables and individual circumstances off this board. Use the teaching team's private channel for identity checks and clashes.
 
