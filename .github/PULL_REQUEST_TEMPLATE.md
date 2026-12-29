@@ -4,7 +4,7 @@ Keep the section that applies. Edit only `groups/Gxx.md` for the relevant group.
 
 ### Link update · after W2 confirmation
 
-Title example · `Update G01 A1` or `Update G01 Slides`. [Submission guide](https://github.com/qmohsu/AAE4301-2026-27/blob/main/SUBMISSIONS.md)
+Title example · `Update G01 A1` or `Update G01 Case Study`. [Submission guide](https://github.com/qmohsu/AAE4301-2026-27/blob/main/SUBMISSIONS.md)
 
 - [ ] I updated only my assignment cell or the relevant team row on our confirmed page.
 - [ ] I used the team home page for W2 setup, the signed PDF’s private commit for A1/A2, or the merged private PR for team work.
