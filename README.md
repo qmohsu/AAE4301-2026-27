@@ -13,7 +13,7 @@ Choose one team for the **Flight Simulator**, **IC Workshop** and **Case Study**
 | --- | --- |
 | W1 · Wed 13 Jan | Check the [schedule](GROUP_SCHEDULE.md). Form a team of four or five. Choose a leader and another member to review the registration. |
 | By Fri 15 Jan, 18:00 | The leader opens [one registration PR](GROUP_REGISTRATION.md) for the team. The reviewer checks it. Put up to two backups in that PR. |
-| W2 · 18–22 Jan | Revise the same PR if needed. Only Martin (Lead TA) approves and merges registrations. Check your private confirmation. Raise any clash within 48 hours. |
+| W2 · 18–22 Jan | Revise the same PR if needed. Li-Ta Hsu or Martin (Lead TA) can merge registration PRs after review. Check your private confirmation. Raise any clash within 48 hours. |
 | After confirmation | Create one private team workspace from the [course template](https://github.com/qmohsu/AAE4301-Case-Study-Template) in W2. Select **Use this template** and choose **Private** for your copy. Use the confirmed ID throughout the course. |
 
 ### Follow your registration
@@ -33,8 +33,8 @@ Issues #1–26 show schedules and manual status labels. Comments do not register
 | Space | What belongs there |
 | --- | --- |
 | This registration board | Group preferences and team size. Enter each member’s full name as on the course roster once in `groups/Gxx.md`. Repository readers can see account names, commits and reviews. |
-| Your private `AAE4301-Gxx` repository | Both lab records, case analysis, final slides and any homework designated as team work. The assigned Reviewer merges each reviewed PR into `main` by the deadline. Two teams sharing a simulator slot each submit their own record. |
-| Individual work, when assigned | Use a private GitHub repository shared only with authorised teaching staff. Follow the assignment brief. |
+| Your private `AAE4301-Gxx` repository | Both lab records, case analysis and final slides. The assigned Reviewer merges each reviewed PR into `main` by the deadline. Two teams sharing a simulator slot each submit their own record. |
+| Assignments 1 and 2 (individual) | Push your signed PDF to `main` in your own private repository, shared only with authorised teaching staff. Send staff the commit link privately by the deadline. |
 
 Keep grades, personal timetables and individual circumstances off this board. Use the teaching team's private channel for identity checks and clashes.
 

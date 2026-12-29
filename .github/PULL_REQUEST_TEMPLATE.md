@@ -18,4 +18,4 @@ Use one PR for the entire team. Title it `Register Gxx`. Replace the prompts and
 - [ ] The names match the roster. We left out student IDs, contact details, personal timetables, grades and coursework.
 - [ ] Another member reviewed the changes and the leader answered any questions.
 
-**For Martin (Lead TA)** · Verify the roster privately, resolve duplicates and confirm capacity before you approve and merge. Only Martin merges registration PRs.
+**Staff check** · Martin (Lead TA) checks enrolment privately, resolves duplicate requests and confirms capacity. Once the team review and staff checks are complete, Li-Ta Hsu or Martin can merge the registration PR.
