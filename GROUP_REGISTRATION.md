@@ -11,10 +11,10 @@ Check the whole team's availability for the full lab and presentation. All group
 
 **Registration is closed until the course announcement.** This board is public. Your GitHub profile, fork, commits, PR and comments are visible to anyone. Check your profile and commit email before posting. If you have a privacy or access concern, contact the teaching team privately first.
 
-1. Choose **A** (leader and Author) and **B** (peer Reviewer). Agree on aliases. Read the [schedule](GROUP_SCHEDULE.md). Issues #1–26 show slots and status only.
-2. **A** forks the course repository when W1 registration opens. In the fork, create a branch such as `register-G01`. From `main` as your starting point, add just `groups/G01.md` for your first choice. Use the example below with your own group code, size and aliases. Do not edit the schedule or another team's file.
+1. Choose **A** (leader and Author) and **B** (peer Reviewer). Check that everyone agrees to list their full name publicly alongside the group schedule. If anyone has concerns, contact Martin privately before creating the file. Read the [schedule](GROUP_SCHEDULE.md). Issues #1–26 show slots and status only.
+2. **A** forks the course repository when W1 registration opens. In the fork, create a branch such as `register-G01`. From `main` as your starting point, add just `groups/G01.md` for your first choice. Use the example below with your group code, size and full names as shown on the course roster. Do not edit the schedule or another team's file.
 3. Commit on that branch. Open a **Pull request** from your branch to `qmohsu/AAE4301-2026-27` → `main`. Title it `Register G01`. Complete the [PR form](.github/PULL_REQUEST_TEMPLATE.md). Include up to two distinct backup IDs, Saturday availability and full-lab status. Use **Pending date** for an undated lab. Share the PR link with B.
-4. **B** opens **Files changed** and leaves a review comment checking team size, both time slots and the proposed file. For example, “G01 has five seats. All five can attend the full lab and the 31 March presentation.” Flag a conflict privately.
+4. **B** opens **Files changed** and leaves a review comment checking the names, team size, both time slots and the proposed file. For example, “G01 has five seats. All five can attend the full lab and the 31 March presentation.” Flag a conflict privately.
 5. **A** replies, makes corrections on the same branch and asks B to recheck. Submit by **Fri 15 Jan 2027, 18:00 HKT**. Keep one PR open per team. No separate PRs for backups or comments to register. Do not push directly to the course `main`.
 
 Example file for a team of five, leader first
@@ -23,10 +23,19 @@ Example file for a team of five, leader first
 # G01
 
 Team size: 5
-Aliases: A, B, C, D, E
+
+| Rotation | Full name as on the course roster |
+| --- | --- |
+| A · Leader | [Full name] |
+| B · First Reviewer | [Full name] |
+| C | [Full name] |
+| D | [Full name] |
+| E | [Full name] |
 ```
 
-Use only agreed aliases. Use the GitHub no-reply email for commits. Share your private team repository link directly with the teaching team. Keep names, IDs, email addresses, personal timetables and lab work out of registration files, PRs and Issues. Show staff your PR link for private identity checks.
+A–E indicate the order for rotating roles. For a team of four, set the size to 4 and omit row E. List names once in the team file. No need to repeat them in the PR description or Issues.
+
+Use the GitHub no-reply email for commits. Keep student IDs, contact details, personal timetables, private repository links, grades and coursework off this public board. Show staff your PR link for private identity checks.
 
 ## 3. Follow the same PR through W2
 
@@ -43,7 +52,7 @@ Check your proposed allocation in W2 and flag conflicts privately within 48 hour
 
 ## 4. Use one private workspace
 
-Once confirmed, select **Use this template** on the public [team template](https://github.com/qmohsu/AAE4301-Case-Study-Template) to create one private `AAE4301-Gxx` repository. Share the link with the teaching team privately. Keep access limited to your team and authorised teaching staff.
+Once confirmed, select **Use this template** on the public [team template](https://github.com/qmohsu/AAE4301-Case-Study-Template) to create one private `AAE4301-Gxx` repository. Share the link with the teaching team privately. Keep access limited to your team and authorised teaching staff. In the private copy of `GROUP_INFO.md`, match each full name to the member’s GitHub username and link their contributions.
 
 - [Flight Simulator record](https://github.com/qmohsu/AAE4301-Case-Study-Template/blob/main/Flight-Simulator/README.md) · Record each member's observation, explanation and limitation in your own copy.
 - [IC Workshop record](https://github.com/qmohsu/AAE4301-Case-Study-Template/blob/main/IC-Workshop/README.md) · Compare AM and FM spectra and speech clarity. Keep evidence for W7.
