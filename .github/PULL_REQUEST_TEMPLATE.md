@@ -1,8 +1,18 @@
-## Team registration
+## AAE4301 · Group page
 
-**Public PR.** Anyone can read this discussion and the commit history. Keep private repository links and coursework out of the PR.
+Keep the section that applies. Edit only `groups/Gxx.md` for the relevant group. This PR is public. Leave names and submission URLs in the file only. Never include coursework, student IDs, contact details, grades, access tokens or invitation links in this PR.
 
-Use one PR for the entire team. Title it `Register Gxx`. Replace the prompts and keep the same PR for revisions. List each member’s full name as shown on the course roster once in `groups/Gxx.md`. Confirm everyone agrees to public listing before committing. Contact Li-Ta or Martin privately first if anyone has concerns.
+### Link update · after W2 confirmation
+
+Title example · `Update G01 A1` or `Update G01 Slides`. [Submission guide](https://github.com/qmohsu/AAE4301-2026-27/blob/main/SUBMISSIONS.md)
+
+- [ ] I updated only my assignment cell or the relevant team row on our confirmed page.
+- [ ] I used the team home page for W2 setup, the signed PDF’s private commit for A1/A2, or the merged private PR for team work.
+- [ ] Li-Ta and Martin have been invited. I checked the link and kept the work private.
+
+### Registration · W1 only
+
+Title example · `Register G01`. Keep one registration PR per team. Use the same branch for corrections and agreed reallocation. Confirm everyone agrees to public names, GitHub usernames and URLs before posting.
 
 | Field | Team response |
 | --- | --- |
@@ -19,3 +29,5 @@ Use one PR for the entire team. Title it `Register Gxx`. Replace the prompts and
 - [ ] Another member reviewed the changes and the leader answered any questions.
 
 **Staff check** · Li-Ta Hsu or Martin (Lead TA) checks enrolment privately, resolves duplicate requests and confirms capacity. Once the team review and staff checks are complete, Li-Ta Hsu or Martin can merge the registration PR.
+
+**Public PRs** · Only Li-Ta or Martin merges either type. Students keep the public PR URL as a receipt.
