@@ -38,7 +38,7 @@ Once confirmed, select **Use this template** on the public [team template](https
 
 - [Flight Simulator record](https://github.com/qmohsu/AAE4301-Case-Study-Template/blob/main/Flight-Simulator/README.md) · Record each member's observation, explanation and limitation in your own copy.
 - [IC Workshop record](https://github.com/qmohsu/AAE4301-Case-Study-Template/blob/main/IC-Workshop/README.md) · Compare AM and FM spectra and speech clarity. Keep evidence for W7.
-- **Case Study** · Keep the same team and confirm the topic in W6. Submit the final deck in `slides/` in your private team repository. Present the version merged by the common deadline.
+- **Case Study** · Keep the same team and confirm the topic in W6. Submit one deck in `slides/` in your private team repository. Include the system diagram and failure analysis in the slides. Post one merged PR link in the Case Study row. Present the version merged by the common deadline.
 
 Enter the Author’s and Reviewer’s full names for each activity in the private [team PR log](https://github.com/qmohsu/AAE4301-Case-Study-Template/blob/main/GROUP_INFO.md#author-and-reviewer-rotation). Follow [How to submit](https://github.com/qmohsu/AAE4301-Case-Study-Template#how-to-submit) in the team template. Keep assessed work off this registration board. Each member uses their own account to author a PR and review a teammate’s work during the semester.
 

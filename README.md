@@ -35,7 +35,7 @@ Issues #1–26 show schedules and manual status labels. Comments do not register
 | Item | Private work | Public group page |
 | --- | --- | --- |
 | A1 and A2 | Each student pushes a signed PDF to their own private `main`. Share only with Li-Ta and Martin. | Add the **commit URL** to your own A1 or A2 cell by the deadline. |
-| Simulator, IC, case diagram, analysis and slides | The team Reviewer merges the checked PR into the private team’s `main` by the deadline. | The Author posts the **merged private PR URL** in the matching team row. |
+| Flight Simulator, IC Workshop and Case Study presentation | The team Reviewer merges the checked PR into the private team’s `main` by the deadline. | The Author posts the **merged private PR URL** in the matching team row. |
 
 Only Li-Ta or Martin merges public PRs. Their processing time does not affect your deadline. See [submission steps and examples](SUBMISSIONS.md) and the [team workflow](https://github.com/qmohsu/AAE4301-Case-Study-Template#how-to-submit). Use the Teaching Plan for dates. Canvas holds the plan link and required grades only.
 
