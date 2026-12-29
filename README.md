@@ -11,8 +11,8 @@ Choose one team for the **Flight Simulator**, **IC Workshop** and **Case Study**
 
 | When | What to do |
 | --- | --- |
-| W1 · Wed 13 Jan | Check the [schedule](GROUP_SCHEDULE.md). Form a team of four or five. Choose a leader (Author A) and a peer Reviewer B. |
-| By Fri 15 Jan, 18:00 | A opens [one registration PR](GROUP_REGISTRATION.md) for the team. B checks it. Put up to two backups in that PR. |
+| W1 · Wed 13 Jan | Check the [schedule](GROUP_SCHEDULE.md). Form a team of four or five. Choose a leader and another member to review the registration. |
+| By Fri 15 Jan, 18:00 | The leader opens [one registration PR](GROUP_REGISTRATION.md) for the team. The reviewer checks it. Put up to two backups in that PR. |
 | W2 · 18–22 Jan | Revise the same PR if needed. Only Martin (Lead TA) approves and merges registrations. Check your private confirmation. Raise any clash within 48 hours. |
 | After confirmation | Create one private team workspace from the [course template](https://github.com/qmohsu/AAE4301-Case-Study-Template) in W2. Select **Use this template** and choose **Private** for your copy. Use the confirmed ID throughout the course. |
 
