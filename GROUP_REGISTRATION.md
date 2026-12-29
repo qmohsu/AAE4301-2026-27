@@ -1,9 +1,9 @@
 # Register a team · AAE4301
-[Course home](README.md) · [Compare the groups](GROUP_SCHEDULE.md) · [Team matching](https://github.com/qmohsu/AAE4301-2026-27/issues/27)
+[**GitHub Group Pages**](groups/README.md) · [**How to Submit (Google Slides)**](https://docs.google.com/presentation/d/1hij1cGPeFhQFFFmbJKsns1rkVM0XhThsdaKB9WbOcfA/preview)
 
 ## 1. Choose together
 
-Check the whole team's availability for the full lab and presentation. All groups use the same IC workshop time. G01–G23 have five places each. G24–G26 have four. Four students applying for a five-place group should be ready to welcome one more teammate.
+[Compare time slots](GROUP_SCHEDULE.md) and check the whole team's availability for the full lab and presentation. All groups use the same IC workshop time. G01–G23 have five places each. G24–G26 have four. Four students applying for a five-place group should be ready to welcome one more teammate.
 
 **Still looking for teammates?** A student on their own, a team of two or three, or a team with no workable slot can use [one matching request](https://github.com/qmohsu/AAE4301-2026-27/issues/27). If you already have a request, update it rather than posting again.
 

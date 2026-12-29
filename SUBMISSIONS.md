@@ -1,12 +1,12 @@
 # Post your submission link
 
-[Open your group page](groups/README.md) · [W1 registration](GROUP_REGISTRATION.md) · [Private team template](https://github.com/qmohsu/AAE4301-Case-Study-Template#how-to-submit)
+[**GitHub Group Pages**](groups/README.md) · [**How to Submit (Google Slides)**](https://docs.google.com/presentation/d/1hij1cGPeFhQFFFmbJKsns1rkVM0XhThsdaKB9WbOcfA/preview)
 
-**One page per group.** In W1 the leader registers the group. After W2 confirmation, use that same page to send Li-Ta and Martin links to the work you keep on private GitHub. You do not need a form, an email submission or a Canvas upload.
+**One page per group.** In W1 the leader [registers the group](GROUP_REGISTRATION.md). After W2 confirmation, use that same page to send Li-Ta and Martin links to the work you keep on private GitHub. You do not need a form, an email submission or a Canvas upload.
 
 ## 1. Give both staff members access
 
-In W2, invite Li-Ta Hsu (`qmohsu`) and Martin Qian (`Qian9921`) to your private repositories. Check both have access before the first deadline. Only teammates and these two staff members should have access to the team copy. Keep your individual work separate, accessible only to you and both staff members.
+In W2, create a private team repository from the [Team Template](https://github.com/qmohsu/AAE4301-Case-Study-Template). Invite Li-Ta Hsu (`qmohsu`) and Martin Qian (`Qian9921`) to your private repositories. Check both have access before the first deadline. Only teammates and these two staff members should have access to the team copy. Keep your individual work separate, accessible only to you and both staff members.
 
 **This page and its history are public.** Only add ordinary GitHub links in the designated cells. The URL exposes the owner, repository name and path. Use names without student IDs. Never publish files, grades, contact information, invitation or temporary download links, tokens or signed URLs. If you have a concern about public identification or access, contact Li-Ta or Martin privately before posting.
 

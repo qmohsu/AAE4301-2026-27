@@ -1,7 +1,7 @@
 # Group schedule · AAE4301
-[Course home](README.md) · [Registration guide](GROUP_REGISTRATION.md) · [Team matching](https://github.com/qmohsu/AAE4301-2026-27/issues/27)
+[**GitHub Group Pages**](groups/README.md) · [**How to Submit (Google Slides)**](https://docs.google.com/presentation/d/1hij1cGPeFhQFFFmbJKsns1rkVM0XhThsdaKB9WbOcfA/preview)
 
-**All times are HKT in 2027.** Each Group ID links to its schedule and status. Select **Group page** to register once in W1 and update submission links by PR after confirmation. Issue comments do not register you. [Submission guide](SUBMISSIONS.md)
+**All times are HKT in 2027.** Each Group ID links to its schedule and status. Select **Group page** to [register once in W1](GROUP_REGISTRATION.md) and update submission links by PR after confirmation. Issue comments do not register you. [Find teammates](https://github.com/qmohsu/AAE4301-2026-27/issues/27) if you need a group.
 
 - **Flight Simulator** · FJ005, 90 minutes. Two teams share a session, with at most 10 students in the room.
 - **IC Workshop** · All 26 groups attend on **Wed 17 Feb, 15:30–18:30**. The Industrial Centre has booked **U204A, U204B and U204C**. The teaching team will confirm which room each group should use. Stay with your team.

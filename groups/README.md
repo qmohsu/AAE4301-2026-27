@@ -1,8 +1,8 @@
 # AAE4301 · Group pages
 
-[Course home](../README.md) · [Schedule and places](../GROUP_SCHEDULE.md) · [Registration](../GROUP_REGISTRATION.md) · [Submission guide](../SUBMISSIONS.md)
+[**How to Submit (Google Slides)**](https://docs.google.com/presentation/d/1hij1cGPeFhQFFFmbJKsns1rkVM0XhThsdaKB9WbOcfA/preview)
 
-Choose your group number. In W1 the leader registers the team by pull request (PR). Once the teaching team confirms your group, use the same page to post links by PR throughout the semester.
+In W1, [compare time slots](../GROUP_SCHEDULE.md) before choosing a group below. The leader [registers the team](../GROUP_REGISTRATION.md) by pull request (PR). After confirmation, return to the same group page to post each submission link by PR.
 
 | G01–G05 | G06–G10 | G11–G15 | G16–G20 | G21–G25 | G26 |
 | --- | --- | --- | --- | --- | --- |

@@ -5,7 +5,7 @@
 >
 > **Anyone can read this board.** Forks, pull requests (PRs), Issues and comments are public. Names, usernames and GitHub URLs are public. Confirm everyone's agreement before posting. Keep all assessed files private. Never post student IDs, contact details, grades, access tokens or invitation links. For help with privacy or access, contact the teaching team privately before posting.
 
-[**Open your group page**](groups/README.md)　·　[**How to submit**](SUBMISSIONS.md)　·　[Compare the 26 groups](GROUP_SCHEDULE.md)　·　[How to register](GROUP_REGISTRATION.md)　·　[Find teammates or request help](https://github.com/qmohsu/AAE4301-2026-27/issues/27)
+[**GitHub Group Pages**](groups/README.md) · [**How to Submit (Google Slides)**](https://docs.google.com/presentation/d/1hij1cGPeFhQFFFmbJKsns1rkVM0XhThsdaKB9WbOcfA/preview)
 
 Choose one team for the **Flight Simulator**, **IC Workshop** and **Case Study**. Each Group ID has a lab slot and a presentation slot. Check both with your team before choosing.
 
@@ -26,7 +26,7 @@ An open PR is a request. Li-Ta or Martin checks the roster privately and confirm
 
 [Available](https://github.com/qmohsu/AAE4301-2026-27/issues?q=is%3Aissue%20label%3AAvailable) · [Pending](https://github.com/qmohsu/AAE4301-2026-27/issues?q=is%3Aissue%20label%3APending) · [Confirmed](https://github.com/qmohsu/AAE4301-2026-27/issues?q=is%3Aissue%20label%3AConfirmed)
 
-Issues #1–26 show schedules and manual status labels. Comments do not register teams. Issue #27 is only for matching.
+Issues #1–26 show schedules and manual status labels. Comments do not register teams. [Issue #27](https://github.com/qmohsu/AAE4301-2026-27/issues/27) is only for matching.
 
 ### Where to submit
 
@@ -37,6 +37,6 @@ Issues #1–26 show schedules and manual status labels. Comments do not register
 | A1 and A2 | Each student pushes a signed PDF to their own private `main`. Share only with Li-Ta and Martin. | Add the **commit URL** to your own A1 or A2 cell by the deadline. |
 | Flight Simulator, IC Workshop and Case Study presentation | The team Reviewer merges the checked PR into the private team’s `main` by the deadline. | The Author posts the **merged private PR URL** in the matching team row. |
 
-Only Li-Ta or Martin merges public PRs. Their processing time does not affect your deadline. See [submission steps and examples](SUBMISSIONS.md) and the [team workflow](https://github.com/qmohsu/AAE4301-Case-Study-Template#how-to-submit). Use the Teaching Plan for dates. Canvas holds the plan link and required grades only.
+Only Li-Ta or Martin merges public PRs. Their processing time does not affect your deadline. See [submission steps and examples](SUBMISSIONS.md). Use the Teaching Plan for dates. Canvas holds the plan link and required grades only.
 
 Discuss clashes, personal circumstances and access issues privately with Li-Ta or Martin.
