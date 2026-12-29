@@ -1,7 +1,9 @@
 # AAE4301 · Avionics Systems
 **Course groups | Semester 2, 2026/27 | Hong Kong time**
 
-> **Private draft · Registration has not opened.** Wait for the W1 announcement before opening a pull request (PR). The schedule is provisional.
+> **Public registration board · Wait for the W1 announcement.** Registration is closed. The schedule is provisional.
+>
+> **Anyone can read this board.** Forks, pull requests (PRs), Issues and comments are public. Use aliases. Keep personal details, private repository links and coursework off this board. For help with privacy or access, contact the teaching team privately before posting.
 
 [**Compare the 26 groups**](GROUP_SCHEDULE.md)　·　[How to register](GROUP_REGISTRATION.md)　·　[Find teammates or request help](https://github.com/qmohsu/AAE4301-2026-27/issues/27)
 
@@ -12,7 +14,7 @@ Choose one team for the **Flight Simulator**, **IC Workshop** and **Case Study**
 | W1 · Wed 13 Jan | Check the [schedule](GROUP_SCHEDULE.md). Form a team of four or five. Choose a leader (Author A) and a peer Reviewer B. |
 | By Fri 15 Jan, 18:00 | A opens [one registration PR](GROUP_REGISTRATION.md) for the team. B checks it. Put up to two backups in that PR. |
 | W2 · 18–22 Jan | Revise the same PR if needed. Only Martin (Lead TA) approves and merges registrations. Check your private confirmation. Raise any clash within 48 hours. |
-| After confirmation | Create one private team workspace from the [course template](https://github.com/qmohsu/AAE4301-Case-Study-Template) when access is provided. Use the confirmed ID throughout the course. |
+| After confirmation | Create one private team workspace from the [course template](https://github.com/qmohsu/AAE4301-Case-Study-Template) in W2. Select **Use this template** and choose **Private** for your copy. Use the confirmed ID throughout the course. |
 
 ### Follow your registration
 

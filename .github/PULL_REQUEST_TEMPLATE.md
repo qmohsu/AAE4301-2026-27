@@ -1,5 +1,7 @@
 ## Team registration
 
+**Public PR.** Anyone can read this discussion and the commit history. Keep private repository links and coursework out of the PR.
+
 Use one PR for the entire team. Title it `Register Gxx`. Replace the prompts and keep the same PR for revisions. Use agreed aliases only.
 
 | Field | Team response |
