@@ -47,6 +47,6 @@ Once confirmed, use the [team template](https://github.com/qmohsu/AAE4301-Case-S
 
 - [Flight Simulator record](https://github.com/qmohsu/AAE4301-Case-Study-Template/blob/main/Flight-Simulator/README.md) · Record each member's observation, explanation and limitation in your own copy.
 - [IC Workshop record](https://github.com/qmohsu/AAE4301-Case-Study-Template/blob/main/IC-Workshop/README.md) · Compare AM and FM spectra and speech clarity. Keep evidence for W7.
-- **Case Study** · Keep the same team and confirm the topic in W6. Use Canvas for your final slide submission.
+- **Case Study** · Keep the same team and confirm the topic in W6. Submit the final deck in `slides/` in your private team repository. Present the version merged by the common deadline.
 
-Rotate Author and Reviewer by activity using the [team rotation](https://github.com/qmohsu/AAE4301-Case-Study-Template/blob/main/GROUP_INFO.md#author-and-reviewer-rotation). Keep all lab evidence and case work in the private team repository.
+Rotate Author and Reviewer by activity using the [team rotation](https://github.com/qmohsu/AAE4301-Case-Study-Template/blob/main/GROUP_INFO.md#author-and-reviewer-rotation). Follow [How to submit](https://github.com/qmohsu/AAE4301-Case-Study-Template#how-to-submit) in the team template. Keep assessed work off this registration board. Each member uses their own account to author a PR and review a teammate’s work during the semester.

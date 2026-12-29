@@ -26,11 +26,14 @@ An open PR is a request. Martin checks the roster privately and confirms the all
 
 Issues #1–26 show schedules and manual status labels. Comments do not register teams. Issue #27 is only for matching.
 
-### Keep the two spaces separate
+### Where to submit
 
 | Space | What belongs there |
 | --- | --- |
 | This registration board | Group preferences, team size and agreed aliases. Repository readers can see account names, commits and reviews. |
-| Your private `AAE4301-Gxx` repository | Group information, both lab records, case analysis and presentation notes. Two teams sharing a simulator session each keep their own record. |
+| Your private `AAE4301-Gxx` repository | Both lab records, case analysis, final slides and any homework designated as team work. The assigned Reviewer merges each reviewed PR into `main` by the deadline. Two teams sharing a simulator slot each submit their own record. |
+| Individual work, when assigned | Use a private GitHub repository shared only with authorised teaching staff. Follow the assignment brief. |
 
-Keep student IDs, contact details, full names and personal circumstances off this board. Use the teaching team's private channel for identity checks and clashes. Submit the final slides on **Canvas by Tue 30 Mar 2027, 18:00** and present the same version.
+Keep student IDs, contact details, full names and personal circumstances off this board. Use the teaching team's private channel for identity checks and clashes.
+
+**All coursework submissions use private GitHub.** See the [team workflow](https://github.com/qmohsu/AAE4301-Case-Study-Template#how-to-submit) for what counts as submitted. Use the Teaching Plan for deadlines. Canvas holds the plan link and required grades only.
