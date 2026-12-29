@@ -4,7 +4,7 @@
 **All times are HKT in 2027.** Each Group ID links to its schedule and status. After registration opens, [submit one PR per team](GROUP_REGISTRATION.md). Issue comments do not register you.
 
 - **Flight Simulator** · FJ005, 90 minutes. Two teams share a session, with at most 10 students in the room.
-- **IC Workshop** · All 26 groups attend on **Wed 17 Feb, 15:30–18:30**. Room assignments are pending. Stay with your team.
+- **IC Workshop** · All 26 groups attend on **Wed 17 Feb, 15:30–18:30**. The Industrial Centre has booked **U204A, U204B and U204C**. The teaching team will confirm which room each group should use. Stay with your team.
 - **Case Study** · Each team has 30 minutes, including 20 minutes to present, 5 minutes for individual questions and 5 minutes for marking and changeover.
 
 | Group | Places | Lab session | Simulator date and time | Case presentation | Venue |
@@ -36,7 +36,7 @@
 | [**G25**](https://github.com/qmohsu/AAE4301-2026-27/issues/25) | 4 | Extra 2a | Pending | Sat 10 Apr · 16:00–16:30 † | TBC (proposed) |
 | [**G26**](https://github.com/qmohsu/AAE4301-2026-27/issues/26) | 4 | Extra 2a | Pending | Sat 10 Apr · 16:30–17:00 † | TBC (proposed) |
 
-† **Sat 10 Apr is proposed.** The change of teaching day and the room still require confirmation.
+† **Sat 10 Apr (W12) is proposed as a replacement for Wed 14 Apr (W13).** The change and the room still require confirmation.
 
 **Extra labs** · Extra 1a and 1b are the first and second sessions on one additional date. Extra 2a is the first session on a second date. Extra 2b is held in reserve. Dates and times will be added after the lab and technical team are confirmed. Check every member's availability again before accepting an extra slot.
 
