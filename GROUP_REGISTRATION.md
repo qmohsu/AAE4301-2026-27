@@ -41,7 +41,7 @@ Use the GitHub no-reply email for commits. Keep student IDs, contact details, pe
 | --- | --- |
 | [Open](https://github.com/qmohsu/AAE4301-2026-27/pulls?q=is%3Apr+is%3Aopen) | Respond to reviews. A request does not reserve a slot. |
 | Alternative agreed | The leader updates the title, proposed ID and filename in the same PR. Use the latest course `main` and keep the original team's file intact if the first choice is taken. The reviewer checks again. |
-| [Merged](https://github.com/qmohsu/AAE4301-2026-27/pulls?q=is%3Apr+is%3Amerged) | Only Martin (Lead TA) approves and merges registration PRs. Check the private confirmation for your final ID. |
+| [Merged](https://github.com/qmohsu/AAE4301-2026-27/pulls?q=is%3Apr+is%3Amerged) | Li-Ta Hsu or Martin (Lead TA) can merge a registration PR after the roster and capacity checks. Check the private confirmation for your final ID. |
 | Closed without merge | Contact Martin privately if you still need a place. |
 
 Martin checks enrolment privately, resolves duplicates and matches whole teams. If requests clash, teams with fewer feasible choices have priority. Early submission gives no priority. Agree on an alternative before changing IDs. Issues show Available, Pending or Confirmed for each slot. Use [#27](https://github.com/qmohsu/AAE4301-2026-27/issues/27) only for matching.

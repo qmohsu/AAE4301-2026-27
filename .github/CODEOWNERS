@@ -1,3 +1,2 @@
-# Lead TA for course registration. Review routing starts after write access is accepted.
-# Exclusive merge rights require active branch rules.
+# Martin is the primary reviewer. The main ruleset lets Li-Ta or Martin merge via PR.
 * @Qian9921
