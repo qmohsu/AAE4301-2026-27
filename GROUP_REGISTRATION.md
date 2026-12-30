@@ -3,7 +3,7 @@
 
 ## 1. Choose together
 
-[Compare time slots](GROUP_SCHEDULE.md) and check the whole team's availability for the full lab and presentation. All groups use the same IC workshop time. G01–G23 have five places each. G24–G26 have four. Four students applying for a five-place group should be ready to welcome one more teammate.
+[Compare time slots](GROUP_SCHEDULE.md) together. For your first choice and every backup, make sure everyone can attend the full 90-minute simulator session and the entire Case Study presentation slot. Discuss conflicts privately with Li-Ta or Martin. All groups use the same IC workshop time. G01–G23 have five places each. G24–G26 have four. Four students applying for a five-place group should be ready to welcome one more teammate.
 
 **Still looking for teammates?** A student on their own, a team of two or three, or a team with no workable slot can use [one matching request](https://github.com/qmohsu/AAE4301-2026-27/issues/27). If you already have a request, update it rather than posting again.
 
@@ -13,8 +13,8 @@
 
 1. Choose a **team leader** to open the PR and another member to review it. Confirm that everyone agrees to publish their full name, GitHub username and submission URLs next to the group schedule. Contact Li-Ta or Martin privately before posting if anyone has concerns. Read the [schedule](GROUP_SCHEDULE.md). Issues #1–26 show slots and status only.
 2. The **team leader** forks the course repository when W1 registration opens. In the fork, create a branch such as `register-G01`. Start from the latest course `main`. Find your first choice in [Group pages](groups/README.md) and edit its existing file, e.g. `groups/G01.md`. Fill the member rows only. List roster names and GitHub usernames, leader first and reviewer second. Leave the submission cells unchanged.
-3. Commit on that branch. Open a **Pull request** from your branch to `qmohsu/AAE4301-2026-27` → `main`. Title it `Register G01`. Complete the **Registration** section of the [PR template](.github/PULL_REQUEST_TEMPLATE.md). Include up to two distinct backup IDs, Saturday availability and full-lab status. Use **Pending date** for an undated lab. Share the PR link with the reviewer.
-4. The **reviewer** opens **Files changed** and leaves a review comment checking the names, team size, both time slots and the proposed file. For example, “G01 has five seats. All five can attend the full lab and the 31 March presentation.” Flag a conflict privately.
+3. Commit on that branch. Open a **Pull request** from your branch to `qmohsu/AAE4301-2026-27` → `main`. Title it `Register G01`. Complete the **Registration** section of the [PR template](.github/PULL_REQUEST_TEMPLATE.md). List up to two distinct backup IDs, indicate Saturday availability and confirm full lab attendance for every choice. Share the PR link with the reviewer.
+4. The **reviewer** opens **Files changed** and leaves a review comment checking the names, team size, the lab and presentation times for each choice and the proposed file. For example, “G01 has five seats. All five can attend the full lab and the 31 March presentation.” Flag a conflict privately.
 5. The **leader** replies, makes corrections on the same branch and asks the reviewer to recheck. Submit by **Fri 15 Jan 2027, 18:00 HKT**. Keep one registration PR open per team. No separate PRs for backups or comments to register. Do not push directly to the course `main`.
 
 In W1, enter names only in the group page, once per member. Keep unused rows blank. Use a GitHub no-reply address for public commits. Keep student IDs, contact details, timetables, grades and files private. No submission links are required for registration.
@@ -30,7 +30,7 @@ In W1, enter names only in the group page, once per member. Keep unused rows bla
 
 Li-Ta and Martin share responsibility for private enrolment checks, duplicate requests and team matching. If requests clash, teams with fewer feasible choices have priority. Early submission gives no priority. Agree on an alternative before changing IDs. Issues show Available, Pending or Confirmed for each slot. Use [#27](https://github.com/qmohsu/AAE4301-2026-27/issues/27) only for matching.
 
-Check your proposed allocation in W2 and flag conflicts privately within 48 hours. Reconfirm any undated lab once its time is available. The first simulator groups, G01–G04, should be confirmed by Fri 22 Jan for Mon 25 Jan.
+Check your proposed allocation in W2 and flag conflicts privately within 48 hours. The first simulator groups, G01–G04, should be confirmed by Fri 22 Jan for Mon 25 Jan.
 
 ## 4. Use one private workspace
 

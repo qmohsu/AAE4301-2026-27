@@ -3,11 +3,11 @@
 
 **All times are HKT in 2027.** Each Group ID links to its schedule and status. Select **Group page** to [register once in W1](GROUP_REGISTRATION.md) and update submission links by PR after confirmation. Issue comments do not register you. [Find teammates](https://github.com/qmohsu/AAE4301-2026-27/issues/27) if you need a group.
 
-- **Flight Simulator** · FJ005, 90 minutes. Two teams share a session, with at most 10 students in the room.
+- **Flight Simulator** · FJ005, 90 minutes. Up to two groups may share a session, with a maximum of 10 students. G21–G26 each have a separate session.
 - **IC Workshop** · All 26 groups attend on **Wed 17 Feb, 15:30–18:30**. The Industrial Centre has booked **U204A, U204B and U204C**. The teaching team will confirm which room each group should use. Stay with your team.
 - **Case Study** · Each team has 30 minutes, including 20 minutes to present, 5 minutes for individual questions and 5 minutes for marking and changeover.
 
-| Group | Places | Lab session | Simulator date and time | Case presentation | Venue | Group page |
+| Group | Places | Monday session | Simulator date and time | Case presentation | Venue | Group page |
 | :--- | ---: | :--- | :--- | :--- | :--- | :--- |
 | [**G01**](https://github.com/qmohsu/AAE4301-2026-27/issues/1) | 5 | M1a | Mon 25 Jan · 12:30–14:00 | Wed 31 Mar · 15:30–16:00 | HJ305 | [G01 page](groups/G01.md) |
 | [**G02**](https://github.com/qmohsu/AAE4301-2026-27/issues/2) | 5 | M1a | Mon 25 Jan · 12:30–14:00 | Wed 31 Mar · 16:00–16:30 | HJ305 | [G02 page](groups/G02.md) |
@@ -29,15 +29,13 @@
 | [**G18**](https://github.com/qmohsu/AAE4301-2026-27/issues/18) | 5 | M5a | Mon 12 Apr · 12:30–14:00 | Sat 10 Apr · 11:40–12:10 † | TBC (proposed) | [G18 page](groups/G18.md) |
 | [**G19**](https://github.com/qmohsu/AAE4301-2026-27/issues/19) | 5 | M5b | Mon 12 Apr · 14:00–15:30 | Sat 10 Apr · 12:10–12:40 † | TBC (proposed) | [G19 page](groups/G19.md) |
 | [**G20**](https://github.com/qmohsu/AAE4301-2026-27/issues/20) | 5 | M5b | Mon 12 Apr · 14:00–15:30 | Sat 10 Apr · 13:20–13:50 † | TBC (proposed) | [G20 page](groups/G20.md) |
-| [**G21**](https://github.com/qmohsu/AAE4301-2026-27/issues/21) | 5 | Extra 1a | Pending | Sat 10 Apr · 13:50–14:20 † | TBC (proposed) | [G21 page](groups/G21.md) |
-| [**G22**](https://github.com/qmohsu/AAE4301-2026-27/issues/22) | 5 | Extra 1a | Pending | Sat 10 Apr · 14:20–14:50 † | TBC (proposed) | [G22 page](groups/G22.md) |
-| [**G23**](https://github.com/qmohsu/AAE4301-2026-27/issues/23) | 5 | Extra 1b | Pending | Sat 10 Apr · 15:00–15:30 † | TBC (proposed) | [G23 page](groups/G23.md) |
-| [**G24**](https://github.com/qmohsu/AAE4301-2026-27/issues/24) | 4 | Extra 1b | Pending | Sat 10 Apr · 15:30–16:00 † | TBC (proposed) | [G24 page](groups/G24.md) |
-| [**G25**](https://github.com/qmohsu/AAE4301-2026-27/issues/25) | 4 | Extra 2a | Pending | Sat 10 Apr · 16:00–16:30 † | TBC (proposed) | [G25 page](groups/G25.md) |
-| [**G26**](https://github.com/qmohsu/AAE4301-2026-27/issues/26) | 4 | Extra 2a | Pending | Sat 10 Apr · 16:30–17:00 † | TBC (proposed) | [G26 page](groups/G26.md) |
+| [**G21**](https://github.com/qmohsu/AAE4301-2026-27/issues/21) | 5 | — | Wed 27 Jan · 09:30–11:00 | Sat 10 Apr · 13:50–14:20 † | TBC (proposed) | [G21 page](groups/G21.md) |
+| [**G22**](https://github.com/qmohsu/AAE4301-2026-27/issues/22) | 5 | — | Wed 27 Jan · 11:00–12:30 | Sat 10 Apr · 14:20–14:50 † | TBC (proposed) | [G22 page](groups/G22.md) |
+| [**G23**](https://github.com/qmohsu/AAE4301-2026-27/issues/23) | 5 | — | Thu 18 Feb · 09:30–11:00 | Sat 10 Apr · 15:00–15:30 † | TBC (proposed) | [G23 page](groups/G23.md) |
+| [**G24**](https://github.com/qmohsu/AAE4301-2026-27/issues/24) | 4 | — | Thu 18 Feb · 11:00–12:30 | Sat 10 Apr · 15:30–16:00 † | TBC (proposed) | [G24 page](groups/G24.md) |
+| [**G25**](https://github.com/qmohsu/AAE4301-2026-27/issues/25) | 4 | — | Fri 5 Mar · 14:30–16:00 | Sat 10 Apr · 16:00–16:30 † | TBC (proposed) | [G25 page](groups/G25.md) |
+| [**G26**](https://github.com/qmohsu/AAE4301-2026-27/issues/26) | 4 | — | Fri 5 Mar · 16:00–17:30 | Sat 10 Apr · 16:30–17:00 † | TBC (proposed) | [G26 page](groups/G26.md) |
 
 † **Sat 10 Apr (W12) is proposed as a replacement for Wed 14 Apr (W13).** The change and the room still require confirmation.
-
-**Extra labs** · Extra 1a and 1b are the first and second sessions on one additional date. Extra 2a is the first session on a second date. Extra 2b is held in reserve. Dates and times will be added after the lab and technical team are confirmed. Check every member's availability again before accepting an extra slot.
 
 If you cannot find a suitable combination, use [team matching](https://github.com/qmohsu/AAE4301-2026-27/issues/27) or contact the teaching team privately. Do not post your timetable here.

@@ -1,13 +1,13 @@
 # AAE4301 · Avionics Systems
 **Registration and submission links | Semester 2, 2026/27 | Hong Kong time**
 
-> **Public course repository · Wait for the W1 announcement.** Registration is closed. The schedule is provisional.
+> **Public course repository · Wait for the W1 announcement.** Registration is closed. The proposed Saturday presentations still need approval.
 >
 > **Anyone can read this board.** Forks, pull requests (PRs), Issues and comments are public. Names, usernames and GitHub URLs are public. Confirm everyone's agreement before posting. Keep all assessed files private. Never post student IDs, contact details, grades, access tokens or invitation links. For help with privacy or access, contact the teaching team privately before posting.
 
 [**GitHub Group Pages**](groups/README.md) · [**How to Submit (Google Slides)**](https://docs.google.com/presentation/d/1hij1cGPeFhQFFFmbJKsns1rkVM0XhThsdaKB9WbOcfA/preview)
 
-Choose one team for the **Flight Simulator**, **IC Workshop** and **Case Study**. Each Group ID has a lab slot and a presentation slot. Check both with your team before choosing.
+Choose one team for the **Flight Simulator**, **IC Workshop** and **Case Study**. Each Group ID has a lab slot and a presentation slot. For every choice, including backups, check that the entire team can attend both the full 90-minute lab and the presentation.
 
 | When | What to do |
 | --- | --- |
