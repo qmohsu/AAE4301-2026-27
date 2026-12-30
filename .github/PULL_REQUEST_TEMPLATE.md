@@ -21,10 +21,9 @@ Title example · `Register G01`. Keep one registration PR per team. Use the same
 | Team size | 4 or 5, including the leader |
 | Backup 1 / Backup 2 | Two different suitable IDs at most, or leave blank |
 | Sat 10 Apr | Yes / Selected slots only / No / Unsure |
-| Full 90-minute simulator lab | Yes / Pending date / No |
 
 - [ ] The team leader changed only `groups/Gxx.md` for the current proposed ID.
-- [ ] Everyone checked the schedule, including the common IC workshop and any provisional dates.
+- [ ] Everyone checked the common IC workshop time and can attend the full 90-minute simulator lab and presentation for every listed choice. We will discuss conflicts privately with Li-Ta or Martin.
 - [ ] The names match the roster. We left out student IDs, contact details, personal timetables, grades and coursework.
 - [ ] Another member reviewed the changes and the leader answered any questions.
 
